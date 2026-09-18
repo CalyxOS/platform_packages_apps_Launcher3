@@ -6,4 +6,9 @@
     <string name="paused_apps_dialog_title">App pausad</string>
     <string name="paused_apps_dialog_message">%1$s pausades direkt från startprogrammet</string>
     <string name="paused_apps_drop_target_label">Pausa app</string>
+    <string name="work_apps_pause_btn_text_calyx">Stäng av arbetsappar</string>
+    <string name="work_apps_paused_title_calyx">Arbetsappar är avstängda</string>
+    <string name="work_apps_enable_btn_text_calyx">Aktivera arbetsappar</string>
+    <string name="work_apps_paused_info_body_calyx">Dina arbetsappar kan inte skicka aviseringar, använda batteriet eller komma åt platsen</string>
+    <string name="work_apps_paused_telephony_unavailable_body_calyx">Dina arbetsappar kan inte ta emot telefonsamtal eller sms, skicka aviseringar, använda batteriet eller komma åt platsen</string>
 </resources>
