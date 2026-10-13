@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="pause">Zaustavi</string>
-    <string name="pause_apps_dialog_title">Zaustaviti %1$s\?</string>
+    <string name="pause_apps_dialog_title">Zaustaviti %1$s?</string>
     <string name="paused_apps_drop_target_label">Zaustavi aplikaciju</string>
     <string name="pause_apps_dialog_message">Obavijesti za %1$s će se zaustaviti</string>
     <string name="paused_apps_dialog_title">Aplikacija zaustavljena</string>

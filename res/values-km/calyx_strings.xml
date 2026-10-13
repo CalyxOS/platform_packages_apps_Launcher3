@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="pause_apps_dialog_title">តើផ្អាក %1$s ឬ\?</string>
+    <string name="pause_apps_dialog_title">តើផ្អាក %1$s ឬ?</string>
     <string name="paused_apps_drop_target_label">កម្មវិធីផ្អាក</string>
     <string name="paused_apps_dialog_message">%1$s ត្រូវបានផ្អាកដោយផ្ទាល់ពី launcher</string>
     <string name="pause">ផ្អាក</string>
