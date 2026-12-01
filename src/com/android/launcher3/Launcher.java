@@ -260,6 +260,7 @@ import java.util.Optional;
 import java.util.function.Predicate;
 import java.util.stream.Stream;
 
+
 /**
  * Default launcher application.
  */
@@ -627,6 +628,7 @@ public class Launcher extends StatefulActivity<LauncherState>
     protected void onHandleConfigurationChanged() {
         Trace.beginSection("Launcher#onHandleconfigurationChanged");
         try {
+            boolean idpApplied = initDeviceProfile(mDeviceProfile.inv);
             if (!initDeviceProfile(mDeviceProfile.inv)) {
                 return;
             }
@@ -668,6 +670,9 @@ public class Launcher extends StatefulActivity<LauncherState>
     protected boolean initDeviceProfile(InvariantDeviceProfile idp) {
         // Load configuration-specific DeviceProfile
         DeviceProfile deviceProfile = idp.getDeviceProfile(this);
+        android.util.Log.d("LabelDebug", "J old=" + System.identityHashCode(mDeviceProfile)
+            + " new=" + System.identityHashCode(deviceProfile)
+            + " newHidden=" + deviceProfile.getWorkspaceProfile().isItemsLabelHidden());
         if (mDeviceProfile == deviceProfile) {
             return false;
         }

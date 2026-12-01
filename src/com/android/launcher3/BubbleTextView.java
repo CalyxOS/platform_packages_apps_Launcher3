@@ -335,6 +335,10 @@ public class BubbleTextView extends TextView implements ItemInfoUpdateReceiver,
 
         mDisplay = a.getInteger(R.styleable.BubbleTextView_iconDisplay, DISPLAY_WORKSPACE);
         final int defaultIconSize;
+        android.util.Log.d("LabelDebug", "F icon=" + System.identityHashCode(this)
+        + " display=" + mDisplay
+        + " hidden=" + mDeviceProfile.getWorkspaceProfile().isItemsLabelHidden()
+        + " textPx=" + mDeviceProfile.getWorkspaceProfile().getIconTextSizePx());
         if (mDisplay == DISPLAY_WORKSPACE) {
             setTextSize(TypedValue.COMPLEX_UNIT_PX,
                     mDeviceProfile.getWorkspaceProfile().getIconTextSizePx());
