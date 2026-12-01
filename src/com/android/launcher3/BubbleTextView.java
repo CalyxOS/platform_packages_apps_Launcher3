@@ -337,7 +337,9 @@ public class BubbleTextView extends TextView implements ItemInfoUpdateReceiver,
         final int defaultIconSize;
         if (mDisplay == DISPLAY_WORKSPACE) {
             setTextSize(TypedValue.COMPLEX_UNIT_PX,
-                    mDeviceProfile.getWorkspaceProfile().getIconTextSizePx());
+                mDeviceProfile.getWorkspaceProfile().isItemsLabelHidden()
+                ? 0
+                : mDeviceProfile.getWorkspaceProfile().getIconTextSizePx());
             setCompoundDrawablePadding(
                     mDeviceProfile.getWorkspaceProfile().getIconDrawablePaddingPx());
             defaultIconSize = mDeviceProfile.getWorkspaceProfile().getIconSizePx();
